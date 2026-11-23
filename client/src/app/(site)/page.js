@@ -41,6 +41,7 @@ export default async function HomePage() {
       {/* <AboutRay /> */}
       <AboutCompany/>
       <Metrics items={METRICS} />
+      <GoogleReviews/>
       <WhoWeTreat />
       <WhyPreventRestore/>
       <FeaturedServices items={services.data} />
@@ -48,7 +49,7 @@ export default async function HomePage() {
       <ApproachSection />
       <WhatWeOffer />
       <LatestBlogs items={blogs.data} />
-      <GoogleReviews/>
+      
       <FullCta />
     </>
   );
