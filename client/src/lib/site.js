@@ -6,7 +6,7 @@ export const SITE = {
   url: (String(process.env.NEXT_PUBLIC_SITE_URL || '').trim() || 'http://localhost:3000').replace(/\/$/, ''),
   phone: '(404) 907-2734',
   phoneHref: 'tel:+14049072734',
-  email: 'raywaters@preventandrestorept.com',
+  email: 'info@preventandrestorept.com',
   address: { street: '137 Johnson Ferry Rd, Suite 2220', city: 'Marietta', region: 'GA', postal: '30068' },
   hours: [
     { day: 'Monday', hours: '9:00 AM – 7:00 PM' },
