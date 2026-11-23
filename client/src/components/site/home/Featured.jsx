@@ -7,6 +7,7 @@ import { EmptyState, MoreLink, SectionHeading } from '../ui';
 import { withSlash } from '@/lib/seo';
 import { REGION_STOCK, SERVICE_STOCK, stockFor } from '@/lib/stockImages';
 import ServicesScroll from './ServicesScroll';
+import ServicesCarousel from './ServicesCarousel';
 
 function Head({ eyebrow, title, intro, href, label, testId }) {
   return (
@@ -34,19 +35,85 @@ function CarouselCard({ item, img, cta, testId }) {
 }
 
 // Scroll-driven presentation of the first 7 services in CMS order.
+// export function FeaturedServices({ items }) {
+//   const list = items.map((s, i) => ({ ...s, img: s.featuredImage?.url || stockFor(SERVICE_STOCK, s.slug, i) }));
+//   return (
+//     <section className="bg-slate-50 py-20 lg:py-28" data-testid="home-services">
+//       <div className="container-site">
+//         <Head eyebrow="Our services" title="Treatment built around you" intro="One-on-one physical therapy blended with strength and conditioning, so you recover, perform and stay active." href="/services/" label="View All Services" testId="home-all-services-link" />
+//         <div className="mt-12">
+//           {list.length ? <ServicesScroll items={list} /> : <EmptyState title="Services are being updated" text="Please check back soon or call us to learn more." />}
+//         </div>
+//       </div>
+//     </section>
+//   );
+// }
+
 export function FeaturedServices({ items }) {
-  const list = items.map((s, i) => ({ ...s, img: s.featuredImage?.url || stockFor(SERVICE_STOCK, s.slug, i) }));
+  const list = items.map((s, i) => ({
+    ...s,
+    img:
+      s.featuredImage?.url ||
+      stockFor(SERVICE_STOCK, s.slug, i),
+  }));
+
   return (
-    <section className="bg-slate-50 py-20 lg:py-28" data-testid="home-services">
+    <section
+      className="overflow-hidden bg-[#001D39] py-20 lg:py-28"
+      data-testid="home-services"
+    >
       <div className="container-site">
-        <Head eyebrow="Our services" title="Treatment built around you" intro="One-on-one physical therapy blended with strength and conditioning, so you recover, perform and stay active." href="/services/" label="View All Services" testId="home-all-services-link" />
-        <div className="mt-12">
-          {list.length ? <ServicesScroll items={list} /> : <EmptyState title="Services are being updated" text="Please check back soon or call us to learn more." />}
+
+        {/* Section heading */}
+        <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+          <div className="max-w-2xl">
+            <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#39B8CC]">
+              Our Services
+            </p>
+
+            <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+              Treatment Built Around You
+            </h2>
+
+            <p className="mt-4 max-w-xl text-base leading-7 text-slate-300">
+              One-on-one physical therapy blended with strength and
+              conditioning, so you recover, perform and stay active.
+            </p>
+          </div>
+
+   {/* <Head  href="/services/" label="View All Services" testId="home-all-services-link" /> */}
+   <MoreLink href="/services/" testId="home-all-services-link" light>
+  View All Services
+</MoreLink>
+          {/* <a
+            href="/services/"
+            className="
+              inline-flex w-fit items-center gap-2
+              rounded-full bg-white px-6 py-3
+              text-sm font-semibold text-[#001D39]
+              transition-colors hover:bg-[#0094B2] hover:text-white
+            "
+            data-testid="home-all-services-link"
+          >
+            View All Services
+            <span aria-hidden="true">→</span>
+          </a> */}
         </div>
+
+        {/* Services carousel */}
+        {list.length ? (
+          <ServicesCarousel items={list} />
+        ) : (
+          <p className="text-slate-300">
+            Services are being updated. Please check back soon.
+          </p>
+        )}
+
       </div>
     </section>
   );
 }
+
 
 // Same carousel style as services; full content lives on the detail pages.
 export function ConditionsSection({ items }) {

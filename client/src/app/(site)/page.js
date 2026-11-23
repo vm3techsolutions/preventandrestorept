@@ -42,8 +42,9 @@ export default async function HomePage() {
       <AboutCompany/>
       <Metrics items={METRICS} />
       <GoogleReviews/>
-      <WhoWeTreat />
+
       <WhyPreventRestore/>
+            <WhoWeTreat />
       <FeaturedServices items={services.data} />
       <ConditionsSection items={conditions.data} />
       <ApproachSection />
