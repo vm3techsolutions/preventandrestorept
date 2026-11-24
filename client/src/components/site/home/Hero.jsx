@@ -6,7 +6,7 @@ import { MoreLink } from '../ui';
 import { SITE } from '@/lib/site';
 
 // Stock footage (Pexels, free licence) until the clinic supplies its own video.
-const HERO_VIDEO = '/videos/Homepageheader.mp4';
+const HERO_VIDEO = '/videos/ResizedHomeBannerVide.mp4';
 const CTA_VIDEO = '/videos/a different kind of PT experience.MP4';
 
 export function HomeHero() {
