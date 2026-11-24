@@ -6,13 +6,13 @@ import { MoreLink } from '../ui';
 import { SITE } from '@/lib/site';
 
 // Stock footage (Pexels, free licence) until the clinic supplies its own video.
-const HERO_VIDEO = '/videos/hero.mp4';
-const CTA_VIDEO = '/videos/cta.mp4';
+const HERO_VIDEO = '/videos/Homepageheader.mp4';
+const CTA_VIDEO = '/videos/a different kind of PT experience.MP4';
 
 export function HomeHero() {
   return (
     <section className="relative flex min-h-[78vh] items-center overflow-hidden bg-navy text-white lg:min-h-[86vh]" data-testid="home-hero">
-      <Image src="/images/stock/stretch.webp" alt="" fill priority sizes="100vw" className="object-cover" />
+      <Image src="/images/BgBanner.jpeg" alt="" fill priority sizes="100vw" className="object-cover" />
       <BgVideo src={HERO_VIDEO} className="absolute inset-0 h-full w-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/75 to-navy/30" aria-hidden />
       <div className="container-site relative py-24">
@@ -44,7 +44,7 @@ export function AboutRay() {
         <div className="reveal relative mx-auto w-full max-w-md lg:mx-0">
           <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-t-full rounded-b-3xl border-2 border-teal/50 sm:translate-x-5 sm:translate-y-5" aria-hidden />
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-full rounded-b-3xl bg-slate-200">
-            <Image src="/images/ray-waters.webp" alt="Dr. Ray Waters, physical therapist and founder of Prevent & Restore Physical Therapy" fill sizes="(min-width:1024px) 420px, 85vw" className="object-cover object-top" />
+            <Image src="/images/BgBanner.jpeg" alt="Dr. Ray Waters, physical therapist and founder of Prevent & Restore Physical Therapy" fill sizes="(min-width:1024px) 420px, 85vw" className="object-cover object-top" />
           </div>
         </div>
         <div className="reveal">
@@ -67,8 +67,8 @@ export function AboutRay() {
 export function FullCta() {
   return (
     <section className="relative overflow-hidden bg-navy text-white" data-testid="home-full-cta">
-      <Image src="/images/stock/rehab-gym.webp" alt="" fill sizes="100vw" className="object-cover" />
-      <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover" />
+      <Image src="/images/CTABGBG.jpg" alt="" fill sizes="100vw" className="object-cover" />
+      <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover object-[50%_30%]" />
       <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-teal/60" aria-hidden />
       <div className="container-site relative grid items-end gap-10 py-24 lg:grid-cols-[1.4fr_1fr] lg:py-32">
         <div className="reveal">

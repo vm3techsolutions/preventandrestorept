@@ -50,7 +50,7 @@ export const METRICS = [
 ];
 
 export const NAV = [
-  { label: 'Home', href: '/' },
+  // { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about-us/' },
   { label: 'Services', href: '/services/' },
   { label: 'What We Treat', href: '/what-we-treat/' },

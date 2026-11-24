@@ -46,7 +46,7 @@ export default function Header({ services = [], conditions = [] }) {
         <Link href="/" className="shrink-0" aria-label={`${SITE.name} home`} data-testid="header-logo-link">
           <Image src="/images/HeaderLogoBg.png" alt={SITE.name} width={1150} height={272} priority className="h-9 w-auto sm:h-10" />
         </Link>
-        <nav aria-label="Main" className="hidden flex-1 items-center justify-center gap-6 whitespace-nowrap xl:flex 2xl:gap-8">
+        <nav aria-label="Main" className="hidden flex-1 items-center justify-center gap-6 whitespace-nowrap xl:flex 2xl:gap-8 ml-12">
           {links.map((n) => {
             const testId = `nav-${n.label.toLowerCase().replace(/\s+/g, '-')}`;
             if (n.items) return <NavDropdown key={n.href} variant={MENUS[n.href].key} label={n.label} href={n.href} items={n.items} allLabel={n.allLabel} active={isActive(n.href)} testId={testId} />;
