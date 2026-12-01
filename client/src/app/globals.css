@@ -1,23 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap');
-
 /* Licensed brand fonts: drop the files into client/public/fonts/ to activate (see README). */
 @font-face {
   font-family: 'Blair';
   src: url('/fonts/BlairITCStd-Medium.woff2') format('woff2');
   font-weight: 500 800;
   font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Futura PT';
-  src: url('/fonts/FuturaPT-Book.woff2') format('woff2');
-  font-weight: 300 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Futura PT';
-  src: url('/fonts/FuturaPT-Demi.woff2') format('woff2');
-  font-weight: 600 800;
   font-display: swap;
 }
 
