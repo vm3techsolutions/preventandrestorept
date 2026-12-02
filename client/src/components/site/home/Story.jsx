@@ -2,6 +2,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Clock, Dumbbell, ShieldCheck, UserRound } from 'lucide-react';
 import { SectionHeading } from '../ui';
+import BgVideo from '../BgVideo';
+
+const CTA_VIDEO = '/videos/a different kind of PT experience.MP4';
 
 // Copy from the client's Who We Help design reference; bento positions per card.
 const AUDIENCES = [
@@ -94,7 +97,8 @@ export function WhatWeOffer() {
     <section className="bg-white py-20 lg:py-28" data-testid="home-offer">
       <div className="container-site grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
         <div className="reveal relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100 lg:aspect-[5/6]">
-          <Image src="/images/stock/neck.webp" alt="A physical therapist treating a patient's neck and shoulder" fill sizes="(min-width:1024px) 55vw, 100vw" className="object-cover" />
+          {/* <Image src="/images/stock/neck.webp" alt="A physical therapist treating a patient's neck and shoulder" fill sizes="(min-width:1024px) 55vw, 100vw" className="object-cover" /> */}
+          <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover object-[50%_30%]" /> 
         </div>
         <div className="reveal">
           <SectionHeading eyebrow="What we offer" title="A different kind of physical therapy experience" intro="If you’ve felt let down by traditional outpatient PT clinics, we offer 1-on-1 care that blends physical therapy with strength and conditioning principles." />

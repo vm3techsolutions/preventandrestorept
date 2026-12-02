@@ -6,7 +6,7 @@ import { MoreLink } from '../ui';
 import { SITE } from '@/lib/site';
 
 // Stock footage (Pexels, free licence) until the clinic supplies its own video.
-const HERO_VIDEO = '/videos/ResizedHomeBannerVide.mp4';
+const HERO_VIDEO = '/videos/Home page header.mp4';
 const CTA_VIDEO = '/videos/a different kind of PT experience.MP4';
 
 export function HomeHero() {
@@ -67,8 +67,14 @@ export function AboutRay() {
 export function FullCta() {
   return (
     <section className="relative overflow-hidden bg-navy text-white" data-testid="home-full-cta">
-      <Image src="/images/CTABGBG.jpg" alt="" fill sizes="100vw" className="object-cover" />
-      <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover object-[50%_30%]" />
+   <Image
+  src="/images/CTABannerImage.jpeg"
+  alt=""
+  fill
+  sizes="100vw"
+  className="object-cover object-[50%_30%] -scale-x-100"
+/>
+      {/* <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover object-[50%_30%]" /> */}
       <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-teal/60" aria-hidden />
       <div className="container-site relative grid items-end gap-10 py-24 lg:grid-cols-[1.4fr_1fr] lg:py-32">
         <div className="reveal">
