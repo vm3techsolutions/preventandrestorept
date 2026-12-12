@@ -1,8 +1,67 @@
 /* Licensed brand fonts: drop the files into client/public/fonts/ to activate (see README). */
-@font-face {
+/* @font-face {
   font-family: 'Blair';
   src: url('/fonts/BlairITCStd-Medium.woff2') format('woff2');
   font-weight: 500 800;
+  font-style: normal;
+  font-display: swap;
+} */
+ /* Blair font - Headings */
+
+@font-face {
+  font-family: 'Blair';
+  src: url('/fonts/blairitcstd-light-webfont.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Blair';
+  src: url('/fonts/blairitcstd-webfont.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Blair';
+  src: url('/fonts/blairitcstd-bold-webfont.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Elza font - Body content */
+
+@font-face {
+  font-family: 'Elza';
+  src: url('/fonts/elza-regular-webfont.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Elza';
+  src: url('/fonts/elza-medium-webfont.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Elza';
+  src: url('/fonts/elza-semibold-webfont.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Elza';
+  src: url('/fonts/elza-bold-webfont.woff2') format('woff2');
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -11,12 +70,35 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
+/* @layer base {
   html { -webkit-font-smoothing: antialiased; }
   body { @apply font-body bg-slate-50 text-slate-700; }
   h1, h2, h3, h4 { @apply font-heading text-navy; }
   ::selection { background: #007791; color: #fff; }
   :focus-visible { outline: 2px solid #0094B2; outline-offset: 2px; }
+} */
+ @layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply font-body bg-slate-50 text-slate-700;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-navy;
+  }
+
+  ::selection {
+    background: #007791;
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0094B2;
+    outline-offset: 2px;
+  }
 }
 
 @layer components {
