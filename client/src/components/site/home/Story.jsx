@@ -37,7 +37,7 @@ function AudienceCard({ a, i }) {
       <span className="absolute left-4 top-4 text-xs font-semibold text-white [text-shadow:0_1px_3px_rgba(0,29,57,0.7)]">{String(i + 1).padStart(2, '0')}</span>
       <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-6">
         <div>
-          <h3 className="font-heading text-2xl font-semibold text-white sm:text-3xl">{a.title}</h3>
+          <h3 className="font-heading text-2xl font-semibold text-white sm:text-2xl">{a.title}</h3>
           <p className="mt-2 max-w-md text-xs leading-relaxed text-slate-200 sm:text-sm">{a.text}</p>
         </div>
     
