@@ -13,7 +13,7 @@ export default function ContactOptions() {
   return (
     <section className="bg-slate-50 py-16 lg:py-20" aria-labelledby="contact-options-heading" data-testid="contact-options">
       <div className="container-site">
-        <h2 id="contact-options-heading" className="display mx-auto max-w-3xl text-center text-2xl text-navy sm:text-3xl lg:text-4xl">Wondering If Prevent &amp; Restore Physical Therapy Is Right for You?</h2>
+        <h2 id="contact-options-heading" className="display mx-auto max-w-5xl text-center text-2xl text-navy sm:text-3xl lg:text-3xl">Wondering If Prevent &amp; Restore Physical Therapy Is Right for You?</h2>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {OPTIONS.map((o) => (
             <article key={o.key} className="card-site flex flex-col p-8" data-testid={`contact-option-${o.key}`}>

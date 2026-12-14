@@ -19,7 +19,7 @@ const reasons = [
 export default function WhyPreventRestore() {
   return (
     <section className="bg-navy py-20 text-white lg:py-28" data-testid="home-why">
-      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.2fr]">
         <SectionHeading
           light
           eyebrow="Why Prevent & Restore"

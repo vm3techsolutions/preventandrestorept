@@ -134,7 +134,7 @@ export function PageHero({
         )}
 
         <h1
-          className="display mt-4 max-w-4xl text-4xl text-white sm:text-4xl lg:text-4xl"
+          className="display mt-4 max-w-5xl text-4xl text-white sm:text-4xl lg:text-4xl"
           data-testid="page-title"
         >
           {title}
@@ -283,10 +283,10 @@ export function CtaBand({
           /> */}
 
           {/* CTA Content */}
-          <div className="relative z-10 grid items-end gap-8 lg:grid-cols-[1.4fr_1fr]">
+          <div className="relative z-10 grid items-end gap-8 lg:grid-cols-[1.4fr_0.8fr]">
 
             <div>
-              <h2 className="display text-3xl text-white sm:text-4xl">
+              <h2 className="display text-3xl text-white sm:text-3xl">
                 {heading}
               </h2>
 

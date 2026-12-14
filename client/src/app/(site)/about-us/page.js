@@ -95,7 +95,7 @@ function TeamMember({ m, i }) {
         <div className="relative"><MemberPhoto m={m} /></div>
       </div>
       <div>
-        <h3 className="display text-3xl text-navy sm:text-4xl">{m.name}</h3>
+        <h3 className="display text-2xl text-navy sm:text-2xl">{m.name}</h3>
         {/* <p className="mt-2 font-medium text-slate-500">{m.credentials}</p> */}
         {m.credentials && (
   <p className="mt-2 font-medium text-slate-500">{m.credentials}</p>
@@ -125,7 +125,7 @@ function TeamSection() {
 function WhySection() {
   return (
     <section className="bg-navy py-20 text-white lg:py-28" data-testid="about-why">
-      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.2fr]">
         <SectionHeading light eyebrow="Why Prevent & Restore" title="A different kind of physical therapy experience" intro="If you’ve felt let down by traditional outpatient PT clinics, we’re here to show you a different kind of experience." />
         <ul className="grid gap-4 sm:grid-cols-2" data-testid="about-why-points">
           {WHY.map((w) => (
