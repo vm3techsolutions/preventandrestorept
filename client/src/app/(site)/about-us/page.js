@@ -116,7 +116,7 @@ function TeamSection() {
   return (
     <section className="container-site py-20 lg:py-28" aria-labelledby="team-heading" data-testid="about-team">
       <p className="eyebrow text-teal">Meet the team</p>
-      <h2 id="team-heading" className="display mt-3 text-2xl text-navy sm:text-3xl lg:text-4xl">The people behind your care</h2>
+      <h2 id="team-heading" className="display mt-3 text-2xl text-navy sm:text-3xl lg:text-3xl">The people behind your care</h2>
       <div className="mt-14 space-y-20">{TEAM.map((m, i) => <TeamMember key={m.name} m={m} i={i} />)}</div>
     </section>
   );

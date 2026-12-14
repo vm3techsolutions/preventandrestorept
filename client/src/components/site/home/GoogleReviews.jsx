@@ -15,7 +15,7 @@ export default function GoogleReviews() {
         <p className="mb-2 text-center text-sm font-semibold uppercase tracking-wider text-teal">
   OUR GOOGLE REVIEWS
 </p>
-<h2 className="mb-8 text-center text-4xl font-bold">
+<h2 className="mb-8 text-center text-3xl font-bold">
   WHAT OUR CLIENTS SAY
 </h2>
 

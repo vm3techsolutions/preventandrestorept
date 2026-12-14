@@ -90,7 +90,7 @@ export function AboutCompany() {
       className="bg-white py-20 lg:py-28"
       data-testid="home-about"
     >
-      <div className="container-site grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+      <div className="container-site grid items-center gap-14 lg:grid-cols-[0.9fr_1.3fr] lg:gap-20">
 
         {/* Organization Image */}
         <div className="reveal relative mx-auto w-full max-w-md lg:mx-0">
@@ -116,7 +116,7 @@ export function AboutCompany() {
             Who We Are
           </p>
 
-          <h2 className="display mt-3 text-3xl text-navy sm:text-4xl">
+          <h2 className="display mt-3 text-3xl text-navy sm:text-3xl">
             About Prevent &amp; Restore
           </h2>
 

@@ -19,7 +19,7 @@ export function SectionHeading({ eyebrow, title, intro, align = 'left', light = 
   return (
     <div className={align === 'center' ? 'mx-auto max-w-6xl text-center' : 'max-w-6xl'}>
       {eyebrow && <p className={`eyebrow ${light ? 'text-teal-100' : 'text-teal'}`}>{eyebrow}</p>}
-      <h2 id={id} className={`display mt-3 text-2xl sm:text-3xl lg:text-4xl ${light ? 'text-white' : 'text-navy'}`}>{title}</h2>
+      <h2 id={id} className={`display mt-3 text-2xl sm:text-3xl lg:text-3xl ${light ? 'text-white' : 'text-navy'}`}>{title}</h2>
       {intro && <p className={`mt-4 text-base md:text-lg ${light ? 'text-slate-300' : 'text-slate-600'}`}>{intro}</p>}
     </div>
   );

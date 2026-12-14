@@ -71,7 +71,7 @@ export function FeaturedServices({ items }) {
               Our Services
             </p>
 
-            <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+            <h2 className="text-3xl font-bold leading-tight text-white sm:text-3xl lg:text-3xl">
               Treatment Built Around You
             </h2>
 

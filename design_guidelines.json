@@ -4,18 +4,17 @@
   "emotional_archetype": "ORGANIC & EARTHY / CLINICAL PRECISION",
   "typography": {
     "headings": {
-      "font_family": "Blair ITC Std, Outfit, Montserrat, Cinzel, sans-serif",
-      "google_font_import": "@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900;1,300..900&family=Outfit:wght@400;500;600;700;800&family=Jost:wght@300;400;500;600;700&display=swap');",
-      "h1": "font-['Blair_ITC_Std',Outfit,Montserrat,sans-serif] text-3xl sm:text-4xl font-bold tracking-tight text-[#001D39]",
-      "h2": "font-['Blair_ITC_Std',Outfit,Montserrat,sans-serif] text-xl sm:text-2xl font-semibold tracking-tight text-[#001D39]",
-      "h3": "font-['Blair_ITC_Std',Outfit,Montserrat,sans-serif] text-lg sm:text-xl font-medium text-[#001D39]",
-      "card_heading": "font-['Blair_ITC_Std',Outfit,Montserrat,sans-serif] text-base font-semibold text-[#001D39]"
+      "font_family": "Blair",
+      "h1": "font-heading text-3xl sm:text-4xl font-bold tracking-tight text-[#001D39]",
+      "h2": "font-heading text-xl sm:text-2xl font-semibold tracking-tight text-[#001D39]",
+      "h3": "font-heading text-lg sm:text-xl font-medium text-[#001D39]",
+      "card_heading": "font-heading text-base font-semibold text-[#001D39]"
     },
     "body": {
-      "font_family": "Futura PT, Jost, Inter, sans-serif",
-      "base": "font-['Futura_PT',Jost,Inter,sans-serif] text-sm text-slate-700 leading-relaxed",
-      "small": "font-['Futura_PT',Jost,Inter,sans-serif] text-xs text-slate-500",
-      "labels": "font-['Futura_PT',Jost,Inter,sans-serif] text-xs font-semibold uppercase tracking-wider text-slate-500"
+      "font_family": "Elza",
+      "base": "font-body text-sm text-slate-700 leading-relaxed",
+      "small": "font-body text-xs text-slate-500",
+      "labels": "font-body text-xs font-semibold uppercase tracking-wider text-slate-500"
     }
   },
   "colors": {

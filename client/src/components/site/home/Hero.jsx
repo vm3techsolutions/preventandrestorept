@@ -16,9 +16,9 @@ export function HomeHero() {
       <BgVideo src={HERO_VIDEO} className="absolute inset-0 h-full w-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/75 to-navy/30" aria-hidden />
       <div className="container-site relative py-24">
-        <div className="max-w-2xl animate-rise">
+        <div className="max-w-3xl animate-rise">
           <p className="eyebrow text-teal-100">East Cobb · Marietta, GA</p>
-          <h1 className="display mt-5 text-4xl text-white sm:text-5xl lg:text-6xl">Feel strong <span className="text-teal-hover">again.</span></h1>
+          <h1 className="display mt-5 text-4xl text-white sm:text-5xl lg:text-5xl">Feel strong <span className="text-teal-hover">again.</span></h1>
           <p className="mt-7 max-w-xl text-base text-slate-200 md:text-lg">
             One-on-one, 60-minute physical therapy with a Doctor of Physical Therapy in East Cobb, Marietta. Relieve pain, rebuild strength and stay active. Book a free discovery call.
           </p>
@@ -49,7 +49,7 @@ export function AboutRay() {
         </div>
         <div className="reveal">
           <p className="eyebrow text-teal">Dr. Ray’s expertise</p>
-          <h2 className="display mt-3 text-3xl text-navy sm:text-4xl">Dr. Ray Waters</h2>
+          <h2 className="display mt-3 text-3xl text-navy sm:text-3xl">Dr. Ray Waters</h2>
           <p className="mt-2 font-medium text-slate-500">PT, DPT, CSCS, CEAS · Owner &amp; Founder</p>
           <p className="mt-6 text-base leading-relaxed text-slate-600 md:text-lg">
             Dr. Ray Waters is an outpatient orthopedic physical therapist with a passion for helping people move better and reducing pain. He specializes in the treatment of musculoskeletal injuries, improving athletic performance, and using preventative techniques to stop pain before it starts.
@@ -76,10 +76,10 @@ export function FullCta() {
 />
       {/* <BgVideo src={CTA_VIDEO} lazy className="absolute inset-0 h-full w-full object-cover object-[50%_30%]" /> */}
       <div className="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-teal/60" aria-hidden />
-      <div className="container-site relative grid items-end gap-10 py-24 lg:grid-cols-[1.4fr_1fr] lg:py-32">
+      <div className="container-site relative grid items-end gap-5 py-24 lg:grid-cols-[1.4fr_1fr] lg:py-32">
         <div className="reveal">
           <p className="eyebrow text-teal-100">Wondering if we are right for you?</p>
-          <h2 className="display mt-4 text-3xl text-white sm:text-4xl lg:text-5xl">Want to get relief faster?</h2>
+          <h2 className="display mt-4 text-3xl text-white sm:text-3xl lg:text-3xl">Want to get relief faster?</h2>
           <p className="mt-5 max-w-xl text-base text-slate-200 md:text-lg">Speak with a PT, check availability and pricing, or book a free discovery call to discuss your needs.</p>
         </div>
         <div className="reveal flex flex-wrap gap-3 lg:justify-end">

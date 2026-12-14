@@ -54,7 +54,7 @@ export function WhoWeTreat() {
           <div>
             <p className="eyebrow flex items-center gap-3 text-teal">Who we help</p>
             {/* <h2 className="mt-5 font-heading text-4xl font-bold leading-[1.05] text-navy sm:text-5xl lg:text-4xl" data-testid="home-who-title">YOUR GOALS. <br/>YOUR MOVEMENT. <em className="block font-heading italic text-teal">YOUR STARTING POINT.</em></h2> */}
-            <h2 className="display mt-3 text-2xl text-navy sm:text-3xl lg:text-4xl" data-testid="home-who-title">
+            <h2 className="display mt-3 text-2xl text-navy sm:text-3xl lg:text-3xl" data-testid="home-who-title">
   YOUR GOALS.<br />
   YOUR MOVEMENT. <br /><em className="text-teal">YOUR STARTING POINT.</em>
 </h2>
