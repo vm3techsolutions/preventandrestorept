@@ -5,6 +5,7 @@ import SocialLinks from './SocialLinks';
 import BusinessHours from './BusinessHours';
 import { LEGAL, SITE, SOCIALS, fullAddress } from '@/lib/site';
 import { withSlash } from '@/lib/seo';
+import WhatsAppButton from './WhatsAppButton';
 
 const EXPLORE = [
   { label: 'Home', href: '/' },
@@ -91,6 +92,7 @@ export default function Footer({ services = [], conditions = [] }) {
           </ul>
         </div>
       </div>
+      <WhatsAppButton />
     </footer>
   );
 }
