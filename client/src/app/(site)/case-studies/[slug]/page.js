@@ -25,10 +25,10 @@ function CaseStudySidebar({ cs }) {
     <aside>
       <section
         className="rounded-2xl border border-slate-200 bg-white p-6"
-        data-testid="related-case-studies"
+        data-testid="related-patient-stories"
       >
         <p className="eyebrow text-teal">
-          Related Case Studies
+          Related Patient Stories
         </p>
 
         <ul className="mt-4 space-y-1">
@@ -69,7 +69,7 @@ export default async function CaseStudyPage({ params }) {
         imageOverlay="bg-gradient-to-r from-[#001D39]/95 via-[#001D39]/75 to-[#001D39]/35"
         crumbs={[
           { label: 'Home', href: '/' },
-          { label: 'Case Studies', href: '/case-studies/' },
+          { label: 'Patient Stories', href: '/patient-stories/' },
           {
             label: cs.title,
             href: withSlash(cs.path),

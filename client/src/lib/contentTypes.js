@@ -11,7 +11,7 @@ export const CONTENT_TYPES = {
     blocksField: 'content', relatedLabel: 'Related services', relatedResource: 'services', sections: true,
   },
   pages: { key: 'pages', kind: 'page', label: 'Page', plural: 'Pages', adminPath: '/admin/pages', publicPrefix: '/', folder: 'pages', blocksField: 'content' },
-  caseStudies: { key: 'caseStudies', kind: 'case', label: 'Case study', plural: 'Case Studies', adminPath: '/admin/case-studies', publicPrefix: '/case-studies/', folder: 'case-studies', blocksField: null },
+  caseStudies: { key: 'caseStudies', kind: 'case', label: 'Patient Story', plural: 'Patient Stories', adminPath: '/admin/patient-stories', publicPrefix: '/patient-stories/', folder: 'patient-stories', blocksField: null },
 };
 
 const SEO = { seoTitle: '', metaDescription: '', canonicalUrl: '', noindex: false };
