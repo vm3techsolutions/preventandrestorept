@@ -44,7 +44,7 @@ export default function ContactPage() {
           <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn-site-outline" data-testid="contact-directions-link"><Navigation className="h-4 w-4" /> Get directions</a>
         </div>
         <div id="request-appointment" className="scroll-mt-28 rounded-3xl border border-slate-200 bg-white p-5 shadow-xl shadow-navy/5 sm:p-8" data-testid="contact-form-card">
-          <p className="eyebrow text-teal">Request appointment</p>
+          <p className="eyebrow text-teal">Book an Appointment</p>
           <h2 className="display mt-3 text-2xl text-navy sm:text-3xl">Send us your details</h2>
           <p className="mt-3 text-slate-600">Complete the form and our team will reach out to schedule your visit.</p>
           <div className="mt-8"><GhlForm /></div>

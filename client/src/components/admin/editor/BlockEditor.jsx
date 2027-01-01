@@ -19,7 +19,7 @@ export const BLOCK_MENU = [
   { id: 'ol', label: 'Numbered list', icon: ListOrdered, make: () => ({ type: 'list', data: { style: 'ordered', items: [''] } }) },
   { id: 'image', label: 'Image', icon: ImageIcon, make: () => ({ type: 'image', data: { url: '', alt: '', caption: '' } }) },
   { id: 'quote', label: 'Quote', icon: Quote, make: () => ({ type: 'quote', data: { text: '', cite: '' } }) },
-  { id: 'cta', label: 'Call to action', icon: MousePointerClick, make: () => ({ type: 'cta', data: { heading: '', text: '', buttonLabel: 'Request Appointment', buttonUrl: '/request-appointment/' } }) },
+  { id: 'cta', label: 'Call to action', icon: MousePointerClick, make: () => ({ type: 'cta', data: { heading: '', text: '', buttonLabel: 'Book an Appointment', buttonUrl: '/request-appointment/' } }) },
   { id: 'disclaimer', label: 'Medical disclaimer', icon: ShieldAlert, make: () => ({ type: 'disclaimer', data: { text: DISCLAIMER } }) },
 ];
 

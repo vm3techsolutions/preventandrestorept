@@ -6,7 +6,7 @@ const prisma = require('../src/lib/prisma');
 const { slugify } = require('../src/lib/slug');
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'seed-data/legacy.json'), 'utf8'));
-const CTA = { ctaHeading: 'Want To Get Relief Faster?', ctaLabel: 'Request Appointment', ctaUrl: '/request-appointment/' };
+const CTA = { ctaHeading: 'Want To Get Relief Faster?', ctaLabel: 'Book an Appointment', ctaUrl: '/request-appointment/' };
 
 async function createOnce(model, where, create) {
   const existing = await prisma[model].findUnique({ where });
