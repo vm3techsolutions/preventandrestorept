@@ -5,12 +5,13 @@ import SocialLinks from './SocialLinks';
 import BusinessHours from './BusinessHours';
 import { LEGAL, SITE, SOCIALS, fullAddress } from '@/lib/site';
 import { withSlash } from '@/lib/seo';
+import WhatsAppButton from './WhatsAppButton';
 
 const EXPLORE = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about-us/' },
   { label: 'Blogs', href: '/blogs/' },
-  { label: 'Case Studies', href: '/case-studies/' },
+  { label: 'Patient Stories', href: '/patient-stories/' },
   { label: 'Contact', href: '/contact/' },
 ];
 
@@ -91,6 +92,7 @@ export default function Footer({ services = [], conditions = [] }) {
           </ul>
         </div>
       </div>
+      {/* <WhatsAppButton /> */}
     </footer>
   );
 }

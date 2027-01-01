@@ -107,7 +107,7 @@ def test_sitemap_regions_and_no_draft_case_study(s):
     drafts = [x['slug'] for x in data(s.get(f"{API}/admin/caseStudies?limit=100")) if x['status'] != 'PUBLISHED']
     assert drafts, "expected a DRAFT example case study"
     for d in drafts:
-        assert not any(l.endswith(f"/case-studies/{d}") for l in locs)
+        assert not any(l.endswith(f"/patient-stories/{d}") for l in locs)
 
 
 # Admin: reviews module removed
@@ -177,7 +177,7 @@ def test_case_study_create_publish_public_delete(s):
         assert s.post(f"{API}/admin/caseStudies/{cs['id']}/publish").status_code == 200
         d = data(requests.get(f"{API}/public/caseStudies/{cs['slug']}"))
         assert d['summary'] == 'TEST summary' and d['plan'] == 'P1' and d['showApproach'] is True
-        assert requests.get(f"{BASE_URL}/case-studies/{cs['slug']}/").status_code == 200
+        assert requests.get(f"{BASE_URL}/patient-stories/{cs['slug']}/").status_code == 200
     finally:
         assert s.delete(f"{API}/admin/caseStudies/{cs['id']}").status_code in (200, 204)
     assert requests.get(f"{API}/public/caseStudies/{cs['slug']}").status_code == 404

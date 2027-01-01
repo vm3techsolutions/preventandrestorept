@@ -55,7 +55,7 @@ export const NAV = [
   { label: 'Services', href: '/services/' },
   { label: 'What We Treat', href: '/what-we-treat/' },
   { label: 'Blogs', href: '/blogs/' },
-  { label: 'Case Studies', href: '/case-studies/' },
+  { label: 'Patient Stories', href: '/patient-stories/' },
   { label: 'Contact', href: '/contact/' },
 ];
 

@@ -8,9 +8,9 @@ import { staticMetadata, withSlash } from '@/lib/seo';
 export const revalidate = 60;
 
 export const metadata = staticMetadata({
-  title: 'Case Studies | Prevent & Restore Physical Therapy',
-  description: 'Non-identifying case studies showing how Prevent & Restore Physical Therapy assesses, plans and progresses care.',
-  path: '/case-studies/',
+  title: 'Patient Stories | Prevent & Restore Physical Therapy',
+  description: 'Non-identifying patient stories showing how Prevent & Restore Physical Therapy assesses, plans and progresses care.',
+  path: '/patient-stories/',
 });
 
 function CaseCard({ c }) {
@@ -33,11 +33,11 @@ export default async function CaseStudiesPage() {
   const { data } = await listSafe('caseStudies', { limit: 50 });
   return (
     <>
-      <PageHero eyebrow="Case studies" title="Case studies" intro="How we assess, plan and progress care, shared without identifying details." crumbs={[{ label: 'Home', href: '/' }, { label: 'Case Studies', href: '/case-studies/' }]} />
-      <section className="container-site py-16 lg:py-20" data-testid="case-studies-list">
+      <PageHero eyebrow="Patient Stories" title="Patient Stories" intro="How we assess, plan and progress care, shared without identifying details." crumbs={[{ label: 'Home', href: '/' }, { label: 'Patient Stories', href: '/patient-stories/' }]} />
+      <section className="container-site py-16 lg:py-20" data-testid="patient-stories-list">
         {data.length
           ? <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{data.map((c) => <CaseCard key={c.slug} c={c} />)}</div>
-          : <EmptyState title="Case studies coming soon" text="Check back soon to read about our approach to care." testId="case-studies-empty" />}
+          : <EmptyState title="Patient stories coming soon" text="Check back soon to read about our approach to care." testId="patient-stories-empty" />}
       </section>
       <CtaBand />
     </>

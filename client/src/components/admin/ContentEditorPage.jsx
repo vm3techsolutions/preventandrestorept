@@ -177,7 +177,7 @@ export default function ContentEditorPage({ typeKey, id }) {
           </Section>
 
           {type.kind === 'case' ? (
-            <Section title="Case study" testId="editor-case"><CaseStudyFields form={form} set={set} /></Section>
+            <Section title="Patient Story" testId="editor-case"><CaseStudyFields form={form} set={set} /></Section>
           ) : (
             <Section title={type.sections ? 'Introduction content (optional)' : 'Content'} testId="editor-content">
               <BlockEditor blocks={form.blocks} onChange={(blocks) => set({ blocks })} folder={type.folder} />
