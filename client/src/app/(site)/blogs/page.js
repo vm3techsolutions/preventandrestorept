@@ -17,8 +17,8 @@ const hrefFor = (q) => {
 export function generateMetadata({ searchParams }) {
   const page = Number(searchParams.page) || 1;
   const meta = staticMetadata({
-    title: page > 1 ? `Physical Therapy Blog – Page ${page} | Prevent & Restore PT` : 'Physical Therapy Blog | Prevent & Restore PT Marietta',
-    description: 'Articles from Prevent & Restore Physical Therapy on pain, injury recovery, movement and prevention.',
+    title: page > 1 ? `Physical Therapy Blog – Page ${page} | Prevent & Restore PT` : 'Physical Therapy Blog | Health & Injury Tips | Marietta, GA',
+    description: 'Explore expert physical therapy tips, injury prevention advice, recovery guides and mobility education from Prevent & Restore in Marietta, GA.',
     path: '/blogs/',
   });
   if (page > 1 && !searchParams.category && !searchParams.tag) meta.alternates.canonical = `${absUrl('/blogs/')}?page=${page}`;

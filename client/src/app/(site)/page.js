@@ -12,8 +12,8 @@ import { AboutCompany } from '@/components/site/home/AboutCompany';
 export const revalidate = 60;
 
 export const metadata = staticMetadata({
-  title: 'Prevent & Restore Physical Therapy Marietta | Feel Strong Again',
-  description: 'At Prevent & Restore PT in Marietta, GA, we treat you like family. Relieve pain, rebuild strength, and protect your future health. Book today.',
+  title: 'Physical Therapy in Marietta, GA | Prevent & Restore',
+  description: 'Get personalized, one-on-one physical therapy in Marietta and East Cobb, GA. Relieve pain, restore movement and build strength with expert care.',
   path: '/',
 });
 

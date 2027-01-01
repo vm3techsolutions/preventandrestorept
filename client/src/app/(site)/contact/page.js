@@ -8,8 +8,8 @@ import { staticMetadata } from '@/lib/seo';
 import GhlStickyForm from '@/components/site/GhlStickyForm';
 
 export const metadata = staticMetadata({
-  title: 'Contact Us | Request an Appointment | Prevent & Restore PT',
-  description: 'Request an appointment with Prevent & Restore Physical Therapy in Marietta, GA. Call (404) 907-2734 or send us a message.',
+  title: 'Contact a Physical Therapist in Marietta, GA ',
+  description: 'Contact Prevent & Restore Physical Therapy in Marietta, GA. Call (404) 907-2734 to discuss your needs or schedule an appointment.',
   path: '/contact/',
 });
 

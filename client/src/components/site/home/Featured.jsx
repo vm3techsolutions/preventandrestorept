@@ -66,7 +66,7 @@ export function FeaturedServices({ items }) {
 
         {/* Section heading */}
         <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-          <div className="max-w-2xl">
+          <div className="max-w-3xl">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#39B8CC]">
               Our Services
             </p>

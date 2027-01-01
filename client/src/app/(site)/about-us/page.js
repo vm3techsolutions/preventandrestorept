@@ -4,8 +4,8 @@ import { CtaBand, PageHero, SectionHeading } from '@/components/site/ui';
 import { staticMetadata } from '@/lib/seo';
 
 export const metadata = staticMetadata({
-  title: 'About Us | Dr. Ray Waters, Dr. Reid Dobson & Prevent & Restore PT Marietta',
-  description: 'Meet Dr. Ray Waters, DPT, CSCS, CEAS, owner and founder, and Dr. Reid Dobson, PT, DPT, OCS, and learn about our one-on-one approach to physical therapy.',
+  title: 'About Our Physical Therapists | Marietta, GA',
+  description: 'Meet the team at Prevent & Restore Physical Therapy in Marietta, GA. Learn about our experience and personalized approach to recovery.',
   path: '/about-us/',
 });
 

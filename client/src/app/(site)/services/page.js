@@ -7,8 +7,8 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 export const revalidate = 60;
 
 export const metadata = staticMetadata({
-  title: 'Physical Therapy Services in Marietta, GA | Prevent & Restore PT',
-  description: 'Explore physical therapy services at Prevent & Restore PT in Marietta, GA, including manual therapy, dry needling, blood flow restriction therapy and more.',
+  title: 'Physical Therapy Services in Marietta, GA | Prevent & Restore',
+  description: 'Explore physical therapy, dry needling, manual therapy, shockwave therapy and personalized training in Marietta and East Cobb, GA.',
   path: '/services/',
 });
 

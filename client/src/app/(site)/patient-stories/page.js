@@ -8,8 +8,8 @@ import { staticMetadata, withSlash } from '@/lib/seo';
 export const revalidate = 60;
 
 export const metadata = staticMetadata({
-  title: 'Patient Stories | Prevent & Restore Physical Therapy',
-  description: 'Non-identifying patient stories showing how Prevent & Restore Physical Therapy assesses, plans and progresses care.',
+  title: 'Physical Therapy Patient Stories | Marietta, GA',
+  description: 'Explore physical therapy patient Stories and there recovery journeys at Prevent & Restore. Discover how personalized care supports better movement.',
   path: '/patient-stories/',
 });
 

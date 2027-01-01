@@ -7,8 +7,8 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 export const revalidate = 60;
 
 export const metadata = staticMetadata({
-  title: 'What We Treat | Prevent & Restore Physical Therapy Marietta',
-  description: 'Back and sciatica pain, shoulder and neck pain, knee pain, foot and ankle pain, sports injuries and more. See the conditions we treat in Marietta, GA.',
+  title: 'Pain & Injury Treatment in Marietta, GA | Prevent & Restore',
+  description: 'Find personalized treatment for back, neck, shoulder, knee, hip and other musculoskeletal conditions at our Marietta physical therapy clinic.',
   path: '/what-we-treat/',
 });
 

@@ -6,7 +6,7 @@ import { SITE } from '@/lib/site';
 export const metadata = {
   ...staticMetadata({
     title: 'Terms & Conditions | Prevent & Restore Physical Therapy',
-    description: 'Terms and conditions for using the Prevent & Restore Physical Therapy website.',
+    description: 'Review the terms and conditions for using the Prevent & Restore Physical Therapy website and its online services.',
     path: '/terms-and-conditions/',
   }),
   robots: { index: false, follow: true },

@@ -4,7 +4,7 @@ import { SITE, fullAddress } from '@/lib/site';
 
 export const metadata = staticMetadata({
   title: 'Privacy Policy | Prevent & Restore Physical Therapy',
-  description: 'How Prevent & Restore Physical Therapy collects, uses and protects your personal information when you use our website.',
+  description: 'Read the Privacy Policy of Prevent & Restore Physical Therapy to understand how website information and personal data are collected and used.',
   path: '/privacy-policy/',
 });
 
