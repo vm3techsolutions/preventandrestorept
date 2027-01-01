@@ -90,7 +90,7 @@ export default async function CaseStudyPage({ params }) {
           className="btn-site mt-8"
           data-testid="case-study-hero-cta"
         >
-          Request Appointment
+          Book an Appointment
         </Link>
       </PageHero>
 

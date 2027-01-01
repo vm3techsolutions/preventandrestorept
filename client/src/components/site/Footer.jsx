@@ -92,7 +92,7 @@ export default function Footer({ services = [], conditions = [] }) {
           </ul>
         </div>
       </div>
-      <WhatsAppButton />
+      {/* <WhatsAppButton /> */}
     </footer>
   );
 }

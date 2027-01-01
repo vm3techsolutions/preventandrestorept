@@ -91,7 +91,7 @@ export default function RegionDetail({ item, index = 0 }) {
       {sections.length > 0 && <ConditionSelector sections={sections} />}
       {sections.map((s, i) => <ConditionSection key={s.anchor} s={s} i={i} image={conditionStock(item.slug, i, index)} />)}
       {faqs.length > 0 && <div className="container-site pb-6"><div className="max-w-3xl"><FaqList faqs={faqs} /></div></div>}
-      <CtaBand heading="Ready to feel better?" text={`Let’s take the next step toward better movement and less ${item.title.toLowerCase()}.`} />
+      <CtaBand heading="Ready to feel better?" text={`Let’s take the next step toward better movement and fewer ${item.title.toLowerCase()}.`} />
     </article>
   );
 }
